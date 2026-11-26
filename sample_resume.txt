@@ -1,0 +1,13 @@
+Summary
+Python developer with experience in Python and JavaScript.
+Completed machine learning courses and projects.
+
+Skills
+Python, JavaScript, pandas, NumPy, scikit-learn, Streamlit, SQL, Git, APIs, OpenAI, Gemini, LangChain
+
+Projects
+Built a heart disease prediction project and an interactive Streamlit dashboard.
+Familiar with APIs, OpenAI, Gemini and LangChain.
+
+Education
+B.S. in Computer Science (Demo Sample Profile — No personal contact details)

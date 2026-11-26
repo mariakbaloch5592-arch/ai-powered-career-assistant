@@ -1,0 +1,13 @@
+job_title,company,location,job_type,required_skills,description
+Junior Python Developer,Demo Tech,Lahore / Remote,Full-time,"Python, SQL, Git, APIs, problem solving","Build Python scripts, work with APIs and databases."
+Machine Learning Intern,Demo AI Lab,Remote,Internship,"Python, Machine Learning, pandas, NumPy, scikit-learn","Prepare data and build introductory ML models."
+Data Analyst,Demo Analytics,Multan / Remote,Full-time,"Python, SQL, Excel, pandas, data visualization","Clean datasets and create reports and dashboards."
+NLP Assistant,Demo Language AI,Remote,Part-time,"Python, NLP, text processing, Machine Learning","Prepare text data and evaluate language models."
+AI Automation Trainee,Demo Automation,Lahore,Trainee,"Python, APIs, OpenAI, LangChain, problem solving","Prototype AI workflows and connect APIs."
+Generative AI Engineer (Junior),Demo GenAI Studio,Karachi / Remote,Full-time,"Python, OpenAI, Gemini, LangChain, RAG, APIs, Streamlit","Build retrieval-augmented generation apps and interactive LLM prototypes."
+Backend Python Developer,Demo Cloud Systems,Islamabad / Remote,Full-time,"Python, FastAPI, SQL, PostgreSQL, REST APIs, Docker, Git","Design scalable backend microservices and database integrations."
+Data Engineer Intern,Demo DataFlow,Remote,Internship,"Python, SQL, ETL, pandas, PostgreSQL, Linux","Build batch data pipelines, clean datasets, and automate ingestion workflows."
+Business Intelligence Analyst,Demo Insights Co.,Lahore / Remote,Full-time,"SQL, Excel, Power BI, Tableau, data visualization, data cleaning","Develop executive KPI dashboards and translate metrics into business insights."
+Deep Learning Research Trainee,Demo Vision Lab,Remote,Trainee,"Python, Deep Learning, PyTorch, NumPy, Machine Learning, statistics","Train and evaluate neural network experiments on benchmark datasets."
+MLOps Associate,Demo Infra AI,Islamabad / Remote,Full-time,"Python, Docker, Git, Linux, CI/CD, AWS, scikit-learn","Package ML models into reproducible pipelines and monitor deployments."
+Full-Stack AI Prototyper,Demo Product Lab,Remote,Contract,"Python, JavaScript, Streamlit, Flask, APIs, OpenAI, Git","Rapidly prototype AI web dashboards and connect frontend experiences to APIs."
